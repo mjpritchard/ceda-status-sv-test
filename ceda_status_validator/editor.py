@@ -81,7 +81,7 @@ def add_entry(
     status_file_model = model.StatusPage.model_validate(status_file_contents)
 
     # Add in the new incident.
-    status_file_model.root.append(incident)
+    status_file_model.incidents.append(incident)
 
     # Write the file back.
     with open("status.json", "w", encoding="utf-8") as thefile:

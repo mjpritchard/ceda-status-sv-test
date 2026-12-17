@@ -67,7 +67,8 @@ poetry run python -m ceda_status_validator.editor add-entry
 
 **PLEASE BE AS TERSE AS POSSIBLE: THERE IS LIMITED SCREEN-SPACE WHEN DISPLAYED IN THE MOTD**
 
-The JSON file can have 0 or more incidents, with each incident having the following fields:
+The top-level JSON object contains an `incidents` array, which can have 0 or more
+incidents. Each incident has the following fields:
 
 Field | Required | Details | Example
 --- | --- | --- | ---

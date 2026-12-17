@@ -86,9 +86,18 @@
     }
   },
   "description": "The root of the status page object, containing a list of incidents",
-  "items": {
-    "$ref": "#/$defs/Incident"
+  "properties": {
+    "incidents": {
+      "items": {
+        "$ref": "#/$defs/Incident"
+      },
+      "title": "Incidents",
+      "type": "array"
+    }
   },
   "title": "StatusPage",
-  "type": "array"
+  "required": [
+    "incidents"
+  ],
+  "type": "object"
 }

@@ -1,10 +1,10 @@
 import datetime as dt
 import typing
 from enum import Enum
-from typing import Annotated, Any, Optional
+from typing import Annotated, Optional
 
 import pydantic
-from pydantic import BaseModel, Field, HttpUrl, RootModel
+from pydantic import BaseModel, Field, HttpUrl
 
 INPUT_DATE_FORMAT = "%Y-%m-%dT%H:%M"
 
@@ -57,7 +57,7 @@ class Incident(BaseModel):
         return str(date.strftime(INPUT_DATE_FORMAT))
 
 
-class StatusPage(RootModel[Any]):
+class StatusPage(BaseModel):
     """The root of the status page object, containing a list of incidents"""
 
-    root: list[Incident]
+    incidents: list[Incident]
