@@ -24,11 +24,11 @@ collections:
               - { name: status, label: Status, widget: select, options: [down, resolved, degraded, "at risk"] }
               - { name: affectedServices, label: Affected services, widget: string }
               - { name: summary, label: Summary, widget: string }
-              - { name: date, label: Reported/planned date, widget: string }
+              - { name: date, label: Reported/planned date, widget: datetime, format: "YYYY-MM-DDTHH:mm" }
               - name: updates
                 label: Updates
                 widget: list
                 fields:
-                  - { name: date, label: Date, widget: string }
+                  - { name: date, label: Date, widget: datetime, format: "YYYY-MM-DDTHH:mm" }
                   - { name: details, label: Details, widget: string }
                   - { name: url, label: Related URL, widget: string, required: false }
