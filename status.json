@@ -7,8 +7,9 @@
       "date": "2026-10-16T11:00",
       "updates": [
         {
-          "date": "2026-10-16T11:00",
-          "details": "Wait times for SSH access are currently longer than usual."
+          "date": "2026-10-17T18:00",
+          "details": "Wait times for SSH access are currently longer than usual.",
+          "url": ""
         }
       ]
     }
