@@ -95,9 +95,9 @@
       "type": "array"
     }
   },
-  "title": "StatusPage",
   "required": [
     "incidents"
   ],
+  "title": "StatusPage",
   "type": "object"
 }
