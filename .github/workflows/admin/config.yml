@@ -1,0 +1,31 @@
+backend:
+  name: github
+  repo: mjpritchard/ceda-status-sv-test
+  branch: main
+
+publish_mode: editorial_workflow
+
+collections:
+  - name: status
+    label: Status
+    files:
+      - name: current
+        label: Current status
+        file: status.json
+        format: json
+        fields:
+          - name: incidents
+            label: Incidents
+            widget: list
+            fields:
+              - { name: status, label: Status, widget: select, options: [down, resolved, degraded, "at risk"] }
+              - { name: affectedServices, label: Affected services, widget: string }
+              - { name: summary, label: Summary, widget: string }
+              - { name: date, label: Reported/planned date, widget: string }
+              - name: updates
+                label: Updates
+                widget: list
+                fields:
+                  - { name: date, label: Date, widget: string }
+                  - { name: details, label: Details, widget: string }
+                  - { name: url, label: Related URL, widget: string, required: false }

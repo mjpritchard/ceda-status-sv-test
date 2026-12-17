@@ -42,6 +42,7 @@ jobs:
       - name: Copy static file
         run: |
            cp status.json public/status.json
+           cp -r admin public/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
