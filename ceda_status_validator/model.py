@@ -18,6 +18,12 @@ def check_date_format(value: T) -> T:
     return value
 
 
+def empty_url_to_none(value: object) -> object:
+    if value == "":
+        return None
+    return value
+
+
 class Status(Enum):
     """A set of pre-defined statuses for an incident"""
 
@@ -32,7 +38,9 @@ class Update(BaseModel):
 
     date: Annotated[dt.datetime, pydantic.BeforeValidator(check_date_format)]
     details: str
-    url: Optional[HttpUrl] = None
+    url: Annotated[Optional[HttpUrl], pydantic.BeforeValidator(empty_url_to_none)] = (
+        None
+    )
 
     @pydantic.field_serializer("date")
     def serialize_date(
