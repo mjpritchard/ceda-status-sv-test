@@ -3,6 +3,9 @@ backend:
   repo: mjpritchard/ceda-status-sv-test
   branch: main
 
+media_folder: media/images
+public_folder: /images
+
 publish_mode: editorial_workflow
 
 collections:
