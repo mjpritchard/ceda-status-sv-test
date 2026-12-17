@@ -2,10 +2,16 @@
 name: Deploy static content to Pages
 
 on:
-  workflow_run:
-    workflows: [Validate JSON against schema]
-    types:
-      - completed
+  # Triggers the workflow on push or pull request events but only for the "main" branch
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+  # Original trigger - omit this for now
+  #workflow_run:
+  #  workflows: [Validate JSON against schema]
+  #  types:
+  #    - completed
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
