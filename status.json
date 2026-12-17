@@ -4,11 +4,12 @@
       "status": "degraded",
       "affectedServices": "jasmin-login applications",
       "summary": "Longer wait times due to increased application volume",
-      "date": "2026-10-16T11:00",
+      "date": "2026-12-17T19:13",
       "updates": [
         {
-          "date": "2026-10-16T11:00",
-          "details": "Wait times for SSH access are currently longer than usual."
+          "date": "2026-12-17T19:13",
+          "details": "Wait times for SSH access are currently longer than usual.",
+          "url": ""
         }
       ]
     }
