@@ -71,5 +71,18 @@
       ]
     }
   ],
-  "announcements": []
+  "announcements": [
+    {
+      "publish_date": "2026-12-22T11:31",
+      "unpublish_date": "2027-12-22T11:31",
+      "details": "Current announcement",
+      "url": "https://example.com"
+    },
+    {
+      "publish_date": "2025-12-22T11:31",
+      "unpublish_date": "2026-10-22T11:32",
+      "details": "Past announcement",
+      "url": ""
+    }
+  ]
 }
