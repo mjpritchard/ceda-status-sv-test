@@ -8,7 +8,8 @@
       "updates": [
         {
           "date": "2026-12-17T14:30",
-          "details": "Tape services ET/JDMA are currently down for essential maintenance until further notice. NLDS is still in operation."
+          "details": "Tape services ET/JDMA are currently down for essential maintenance until further notice. NLDS is still in operation.",
+          "url": ""
         }
       ]
     },
@@ -20,7 +21,8 @@
       "updates": [
         {
           "date": "2026-12-21T15:00",
-          "details": "The JASMIN Notebooks service is now operational again."
+          "details": "The JASMIN Notebooks service is now operational again.",
+          "url": ""
         }
       ]
     },
@@ -32,11 +34,13 @@
       "updates": [
         {
           "date": "2026-12-21T15:30",
-          "details": "Work now completed."
+          "details": "Work now completed.",
+          "url": ""
         },
         {
           "date": "2026-12-21T09:30",
-          "details": "Unfortunately another urgent software update is required, involving reboot of all servers. Work is planned to start at 13:00 today, most services will be unavailable during this time. Apologies for any inconvenience."
+          "details": "Unfortunately another urgent software update is required, involving reboot of all servers. Work is planned to start at 13:00 today, most services will be unavailable during this time. Apologies for any inconvenience.",
+          "url": ""
         }
       ]
     },
@@ -48,7 +52,8 @@
       "updates": [
         {
           "date": "2026-10-21T07:30",
-          "details": "Parts of RAL site to shutdown for power work in Jan 2027. Plans do not include buildings affecting JASMIN, but services at risk from Fri 15 Jan 13:00 GMT until Mon 18 Jan (time TBC)"
+          "details": "Parts of RAL site to shutdown for power work in Jan 2027. Plans do not include buildings affecting JASMIN, but services at risk from Fri 15 Jan 13:00 GMT until Mon 18 Jan (time TBC)",
+          "url": ""
         }
       ]
     },
@@ -72,6 +77,12 @@
       "unpublish_date": "2027-01-10T09:30",
       "details": "Here is a banner.",
       "url": "https://example.com"
+    },
+    {
+      "publish_date": "2027-01-11T10:08",
+      "unpublish_date": "2026-01-19T10:08",
+      "details": "Future thing in Jan.",
+      "url": ""
     }
   ]
 }
