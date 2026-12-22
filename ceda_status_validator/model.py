@@ -65,7 +65,31 @@ class Incident(BaseModel):
         return str(date.strftime(INPUT_DATE_FORMAT))
 
 
+class Announcement(BaseModel):
+    """An announcement displayed between its publication and unpublication dates"""
+
+    publish_date: Annotated[dt.datetime, pydantic.BeforeValidator(check_date_format)]
+    unpublish_date: Annotated[dt.datetime, pydantic.BeforeValidator(check_date_format)]
+    details: str
+    url: Annotated[Optional[HttpUrl], pydantic.BeforeValidator(empty_url_to_none)] = (
+        None
+    )
+
+    @pydantic.field_serializer("publish_date")
+    def serialize_publish_date(
+        self, date: dt.datetime, _info: pydantic.FieldSerializationInfo
+    ) -> str:
+        return str(date.strftime(INPUT_DATE_FORMAT))
+
+    @pydantic.field_serializer("unpublish_date")
+    def serialize_unpublish_date(
+        self, date: dt.datetime, _info: pydantic.FieldSerializationInfo
+    ) -> str:
+        return str(date.strftime(INPUT_DATE_FORMAT))
+
+
 class StatusPage(BaseModel):
-    """The root of the status page object, containing a list of incidents"""
+    """The root of the status page object, containing incidents and announcements"""
 
     incidents: list[Incident]
+    announcements: list[Announcement] = Field(default_factory=list)

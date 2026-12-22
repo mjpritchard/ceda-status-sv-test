@@ -68,7 +68,8 @@ poetry run python -m ceda_status_validator.editor add-entry
 **PLEASE BE AS TERSE AS POSSIBLE: THERE IS LIMITED SCREEN-SPACE WHEN DISPLAYED IN THE MOTD**
 
 The top-level JSON object contains an `incidents` array, which can have 0 or more
-incidents. Each incident has the following fields:
+incidents, and an optional `announcements` array, which can have 0 or more announcements.
+Each incident has the following fields:
 
 Field | Required | Details | Example
 --- | --- | --- | ---
@@ -85,6 +86,15 @@ Field | Required | Details | Example
 date | yes | date of the update/report | format as above
 details | yes | **Concise** text report | `Issue reported: under investigation`, `Issue now resolved, please report any further issues`, `Planned maintenance`, etc.
 url | no | URL of related news item or other info | 
+
+Each announcement has the following fields:
+
+Field | Required | Details | Example
+--- | --- | --- | ---
+publish_date | yes | Date/time when the announcement becomes visible | `2026-12-17T14:30`
+unpublish_date | yes | Date/time when the announcement stops being visible | `2027-01-10T09:30`
+details | yes | Announcement text | `Service information banner`
+url | no | URL related to the announcement |
 
 ## Content management
 

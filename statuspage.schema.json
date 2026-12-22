@@ -1,5 +1,46 @@
 {
   "$defs": {
+    "Announcement": {
+      "description": "An announcement displayed between its publication and unpublication dates",
+      "properties": {
+        "publish_date": {
+          "format": "date-time",
+          "title": "Publish Date",
+          "type": "string"
+        },
+        "unpublish_date": {
+          "format": "date-time",
+          "title": "Unpublish Date",
+          "type": "string"
+        },
+        "details": {
+          "title": "Details",
+          "type": "string"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "format": "uri",
+              "maxLength": 2083,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        }
+      },
+      "required": [
+        "publish_date",
+        "unpublish_date",
+        "details"
+      ],
+      "title": "Announcement",
+      "type": "object"
+    },
     "Incident": {
       "description": "An incident contains details and a list of updates associated with it",
       "properties": {
@@ -85,13 +126,20 @@
       "type": "object"
     }
   },
-  "description": "The root of the status page object, containing a list of incidents",
+  "description": "The root of the status page object, containing incidents and announcements",
   "properties": {
     "incidents": {
       "items": {
         "$ref": "#/$defs/Incident"
       },
       "title": "Incidents",
+      "type": "array"
+    },
+    "announcements": {
+      "items": {
+        "$ref": "#/$defs/Announcement"
+      },
+      "title": "Announcements",
       "type": "array"
     }
   },
